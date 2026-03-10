@@ -1,0 +1,10 @@
+Write a LinkedIn post that follows the "Viral Content" framework.
+Structure:
+- Hook: The first 2 lines must be undeniable.
+- Story/Value: The meaty middle. Use bullet points for readability.
+- Insight: A unique perspective.
+- Call to Action: A question or invitation to comment.
+
+Tone: Professional but conversational, high energy, and authoritative.
+Idea: {idea}
+Analysis: {analysis}

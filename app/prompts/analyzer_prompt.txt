@@ -1,0 +1,7 @@
+Analyze the following idea and provide a structured breakdown for a viral LinkedIn post.
+Focus on:
+1. Target Audience: Who will benefit from this?
+2. Core Message: What is the one key takeaway?
+3. Emotional Trigger: Why would people care?
+
+Idea: {idea}
